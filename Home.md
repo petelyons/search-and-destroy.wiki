@@ -8,3 +8,4 @@ Games like Civilization took the Empire premise to new levels of complexity.  Ga
 
 ![Game Image](https://github.com/petelyons/search-and-destroy/blob/master/doc/sad.png)
 
+What you see above is a snapshot of early in a game. Red has captured a few cities on their continent, but still has more to explore. The coastal cities are building ships (Destroyer, Transport and Submarine) while the inland city is producing infantry units. An automatic movement path has been set between the inland city and the coastal city producing transports.  A completed Destroyer is at anchor in the channel between Red's home continent and another, as yet unexplored continent.  A loaded transport has left the city and is selected with the cursor so it's ready to be moved.
