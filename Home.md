@@ -1,8 +1,10 @@
 # Search and Destroy
 
-A game inspired by Walter Bright's (of Zortech C++ and D language fame) console war game 'Empire' and my old Avalon Hill board games like Tactics II.  
+A game inspired by Walter Bright's (of Zortech C++ and D language fame) console war game 'Empire' and hex based board games like Tactics II.  
 
 The goal of Search and Destroy is the same as Empire's; build your nation's armed services and conquer the world. 
+
+There are a variety of units you can build and each has capabilities that make it better suited for different roles.
 
 Games like Civilization took the Empire premise to new levels of complexity.  Games like Command and Conquer added fast paced twitch play.  This game avoids all of that and aims for clean and simple game play.
 
