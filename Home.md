@@ -6,5 +6,5 @@ The goal of Search and Destroy is the same as Empire's; build your nation's arme
 
 Games like Civilization took the Empire premise to new levels of complexity.  Games like Command and Conquer added fast paced twitch play.  This game eschews complexity, a fast pace and glitzy UI and aims for clean and simple game play.
 
-![Game Image]( search-and-destroy/doc/sad.png )
+![Game Image](https://github.com/petelyons/search-and-destroy/blob/master/doc/sad.png)
 
